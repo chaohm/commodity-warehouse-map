@@ -1,0 +1,9 @@
+# Generated files
+warehouse_map.html
+*.pyc
+__pycache__/
+.pytest_cache/
+.venv/
+dist/
+*.egg-info/
+.DS_Store

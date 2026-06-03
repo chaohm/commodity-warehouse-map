@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "commodity-warehouse-map"
+version = "0.1.0"
+description = "大宗商品交割仓库地图可视化库 — Interactive warehouse maps for SHFE/INE/LME commodity exchanges"
+license = {text = "MIT"}
+readme = "README.md"
+authors = [{name = "HM Chao"}]
+requires-python = ">=3.10"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = [
+    "folium>=0.17",
+    "branca>=0.7",
+]
+keywords = ["commodity", "warehouse", "LME", "SHFE", "INE", "copper", "futures", "map", "visualization"]
+
+[project.urls]
+Homepage = "https://github.com/hm-chao/commodity-warehouse-map"
+Repository = "https://github.com/hm-chao/commodity-warehouse-map.git"
+Issues = "https://github.com/hm-chao/commodity-warehouse-map/issues"
+
+[project.scripts]
+cwm = "cwm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cwm*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
